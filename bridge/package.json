@@ -24,7 +24,7 @@
     "demo": "node --no-warnings dist/demo.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.0.0"
   },
   "devDependencies": {
